@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/an.anha/Documents/personal/code/build",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -arch arm64 -o CMakeFiles/code.dir/main.cpp.o -c /Users/an.anha/Documents/personal/code/main.cpp",
+  "file": "/Users/an.anha/Documents/personal/code/main.cpp",
+  "output": "CMakeFiles/code.dir/main.cpp.o"
+}
+]
